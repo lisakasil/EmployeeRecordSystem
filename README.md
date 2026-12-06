@@ -1,4 +1,4 @@
-# EmployeeRecordSystem
+# Employee Record System
 A simple employee record system with the following instructions.
 
 You have been tasked with creating an Employee Record System for your company's Human
